@@ -16,11 +16,17 @@ namespace AD_I2_Z2
     /// </summary>
     public partial class OknoEdycjiOsoby : Window
     {
-        public Osoba Osoba { get; set; } = new Osoba() { Imię = "Adam", Nazwisko = "Mickiewicz" };
-        public OknoEdycjiOsoby()
+        public Osoba Osoba { get; set; }
+        public OknoEdycjiOsoby(Osoba osoba)
         {
+            Osoba = osoba;
             DataContext = Osoba;
             InitializeComponent();
+        }
+
+        private void Zamknij(object sender, RoutedEventArgs e)
+        {
+            Close();
         }
     }
 }

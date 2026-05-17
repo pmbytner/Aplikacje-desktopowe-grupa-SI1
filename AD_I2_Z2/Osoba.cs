@@ -43,14 +43,17 @@ namespace AD_I2_Z2
 
         public string ImięNazwisko => $"{Imię} {Nazwisko}";
         public string Wiek => $"{Math.Floor((DateTime.Now - DataUrodzenia).Days / 365.25)}";
+        public string TytułOknaEdycji => $"Edycja: {ImięNazwisko}";
+        public string Podsumowanie => $"Osoba ma na imię {Imię}, na nazwisko {Nazwisko} i ma {Wiek} lat/a.";
+        public string SkrótNaLiście => $"{ImięNazwisko} ({Wiek})";
 
         //notyfikacje o zmianie właściwości
         public event PropertyChangedEventHandler? PropertyChanged;
         static Dictionary<string, IEnumerable<string>> PowiązaneWłaściwości = new()
         {
-            ["Imię"] = new string[] { "ImięNazwisko" },
-            ["Nazwisko"] = new string[] { "ImięNazwisko" },
-            ["DataUrodzenia"] = new string[] { "Wiek" },
+            ["Imię"] = new string[] { "ImięNazwisko", "TytułOknaEdycji", "Podsumowanie", "SkrótNaLiście" },
+            ["Nazwisko"] = new string[] { "ImięNazwisko", "TytułOknaEdycji", "Podsumowanie", "SkrótNaLiście" },
+            ["DataUrodzenia"] = new string[] { "Wiek", "Podsumowanie", "SkrótNaLiście" },
         };
         private void NotyfikujOZmianieWłaściwości([CallerMemberName] string identyfikatorWłaściwości = "")
         {
