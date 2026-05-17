@@ -1,5 +1,5 @@
 ﻿<Window
-    x:Class="AD_I2_Z2.MainWindow"
+    x:Class="AD_I2_Z2.OknoEdycjiOsoby"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -33,10 +33,7 @@
         <TextBox
             Grid.Column="1"
             Grid.Row="0"
-            Text="{Binding
-                Path=Imię,
-                UpdateSourceTrigger=PropertyChanged
-            }"
+            Text="{Binding Imię}"
             />
         <TextBox
             Grid.Column="1"

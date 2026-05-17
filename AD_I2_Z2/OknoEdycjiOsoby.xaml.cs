@@ -12,12 +12,12 @@ using System.Windows.Shapes;
 namespace AD_I2_Z2
 {
     /// <summary>
-    /// Interaction logic for MainWindow.xaml
+    /// Interaction logic for OknoEdycjiOsoby.xaml
     /// </summary>
-    public partial class MainWindow : Window
+    public partial class OknoEdycjiOsoby : Window
     {
         public Osoba Osoba { get; set; } = new Osoba() { Imię = "Adam", Nazwisko = "Mickiewicz" };
-        public MainWindow()
+        public OknoEdycjiOsoby()
         {
             DataContext = Osoba;
             InitializeComponent();
